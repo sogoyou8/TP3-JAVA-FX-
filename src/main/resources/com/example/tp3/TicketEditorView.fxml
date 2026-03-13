@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.tp3.TicketEditorController"
+      spacing="10"
+      padding="15">
+    <Label text="Editeur de ticket" styleClass="page-title"/>
+    <TextField fx:id="titleField" promptText="Titre"/>
+    <TextField fx:id="customerField" promptText="Client"/>
+    <ComboBox fx:id="priorityBox"/>
+    <DatePicker fx:id="datePicker"/>
+    <TextArea fx:id="descriptionArea" promptText="Description"/>
+    <CheckBox fx:id="urgentCheck" text="Urgent"/>
+    <ComboBox fx:id="statusBox"/>
+    <HBox spacing="10">
+        <Button text="Enregistrer" onAction="#handleSave"/>
+        <Button text="Reinitialiser" onAction="#handleReset"/>
+    </HBox>
+    <Label fx:id="statusLabel" text="Pret." styleClass="status-label"/>
+</VBox>
